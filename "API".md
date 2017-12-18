@@ -38,11 +38,9 @@ De kleur kun je op drie manieren aangeven:
 * Je tikt een RGB-waarde in: drie getallen tussen de 0 en 255, gescheiden door komma's. Bijvoorbeeld '25,120,255'.
 
 `print(tekst)`
-
 Print tekst op het tekenblad, vanuit de linker bovenhoek (als een normale tekstpagina).
 Je kunt letterlijke tekst opgeven, zet er dan aanhalingstekens omheen: "tekst". Je kunt ook de naam van een variabele opgeven, zonder aanhalingstekens. Dan wordt de waarde van die variabele geprint.
 
 `println(tekst)`
-
 Print tekst op het tekenblad, vanuit de linker bovenhoek (als een normale tekstpagina). Na het printen van de tekst gaat de tekstcursor naar een nieuwe regel.
 Je kunt letterlijke tekst opgeven, zet er dan aanhalingstekens omheen: "tekst". Je kunt ook de naam van een variabele opgeven, zonder aanhalingstekens. Dan wordt de waarde van die variabele geprint.
